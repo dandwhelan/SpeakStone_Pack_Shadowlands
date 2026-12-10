@@ -444,7 +444,6 @@ local C = {
 ["58909_description"]="1396",
 ["58910_description"]="1351",
 ["58911_description"]="1436",
-["58912_description"]="918,1993",
 ["58914_description"]="1340",
 ["58915_description"]="1454",
 ["58916_description"]="982,2309",
