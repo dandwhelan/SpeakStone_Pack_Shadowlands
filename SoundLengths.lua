@@ -2141,6 +2141,7 @@ SpeakStoneSoundLengths_Pack_Shadowlands = {
     ["60067_completion.ogg"] = 2.80,
     ["60067_description.ogg"] = 23.36,
     ["60092_description.ogg"] = 10.80,
+    ["60097_completion.ogg"] = 8.46,
     ["60098_completion.ogg"] = 0.88,
     ["60098_description.ogg"] = 21.70,
     ["60099_description.ogg"] = 11.50,
