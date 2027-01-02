@@ -1,5 +1,13 @@
 # Changelog
 
+## 7.0.8 (January 2027)
+
+- 23 lines re-recorded.
+
+Please update SpeakStone and all its voice packs together.
+
+Unofficial; not affiliated with Blizzard Entertainment. The voices are similar to the in-game characters.
+
 ## 7.0.5 (January 2027)
 
 - 142 lines re-recorded.
